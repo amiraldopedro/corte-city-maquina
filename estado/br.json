@@ -32092,14 +32092,11 @@
    "clipe_url": "https://www.twitch.tv/alanzoka/clip/WimpyBenevolentFishMcaT-Rk3IFgm7pGI8dC6Z",
    "clipe_ids": [
     "LitigiousDeterminedChoughKappaPride-2B-l8_PlJlfOgdgz",
-    "LitigiousDeterminedChoughKappaPride-2B-l8_PlJlfOgdgz",
     "ScaryGrossButterRuleFive-JwvjIHCole0MeZUd",
     "WimpyBenevolentFishMcaT-Rk3IFgm7pGI8dC6Z"
    ],
    "titulos_chat": [
     "Mano ?",
-    "gta 6 vivendo a vida curtindo adoidado é - !progresso",
-    "gta 6 vivendo a vida curtindo adoidado é - !progresso",
     "gta 6 vivendo a vida curtindo adoidado é - !progresso"
    ],
    "views": 33,
@@ -32162,7 +32159,6 @@
     "s",
     "I EDGE TO CASEOH?",
     "f",
-    "[688/730] 🔴 YOUR GTA 6 CLIPS -> WHOS THE BEST PLAYER IN JYNXZI ESPORTS 🔴 MINI 1v1 TOURNEY 🔴",
     "[688/730] 🔴 YOUR GTA 6 CLIPS -> WHOS THE BEST PLAYER IN JYNXZI ESPORTS 🔴 MINI 1v1 TOURNEY 🔴",
     "Crazy GTA clip"
    ],
@@ -32241,6 +32237,40 @@
    "youtube_id": "EB33fyDb1m8",
    "publicar_em": "2026-11-29T21:00:00Z",
    "postado_em": "2026-11-28T16:59:10+00:00",
+   "envio_pendente": null
+  },
+  "mod_hItEPio97RQ": {
+   "id": "mod_hItEPio97RQ",
+   "canal": "br",
+   "status": "postado",
+   "criado_em": "2026-11-28T17:00:11+00:00",
+   "atualizado_em": "2026-11-28T17:00:18+00:00",
+   "tipo": "short",
+   "jogo": "Grand Theft Auto VI",
+   "titulo": "Ele mudou o país do console e jogou o GTA 6 antes de todo mundo!",
+   "gancho": "ELE JOGOU O GTA 6 ANTES",
+   "descricao": "Ele mudou o país do console e jogou o GTA 6 antes de todo mundo!\n\nIdeia e gameplay: Makhluk MARS (https://www.youtube.com/watch?v=hItEPio97RQ)\nVersão em português: Corte City.\n\n#gta6 #gtavi #shorts",
+   "tags": [
+    "gta 6",
+    "gta vi",
+    "gta 6 gameplay",
+    "shorts",
+    "cortes gta"
+   ],
+   "feito_em": "2026-11-28T17:00:11+00:00",
+   "nome": "Makhluk MARS",
+   "streamer": "corte-city",
+   "plataforma": "youtube",
+   "quadro": "modelado",
+   "duracao": 28.0,
+   "modelo_de": "https://www.youtube.com/watch?v=hItEPio97RQ",
+   "video_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/mod_hItEPio97RQ.mp4",
+   "video_asset": 805302809,
+   "thumb_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/mod_hItEPio97RQ.jpg",
+   "thumb_asset": 805302893,
+   "youtube_id": "5zAzLeBfkl8",
+   "publicar_em": "2026-11-30T00:00:00Z",
+   "postado_em": "2026-11-28T17:00:18+00:00",
    "envio_pendente": null
   }
  },
@@ -36687,7 +36717,7 @@
   "2026-11-25": 100,
   "2026-11-26": 100,
   "2026-11-27": 400,
-  "2026-11-28": 100
+  "2026-11-28": 200
  },
  "envios": {
   "2026-11-18": 40,
@@ -36699,7 +36729,7 @@
   "2026-11-24": 6,
   "2026-11-25": 1,
   "2026-11-26": 1,
-  "2026-11-28": 1
+  "2026-11-28": 2
  },
  "canais_yt": {
   "@IShowSpeed": "UCWsDFcIhY2DBi3GB5uykGXA"
