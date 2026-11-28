@@ -32272,6 +32272,40 @@
    "publicar_em": "2026-11-30T00:00:00Z",
    "postado_em": "2026-11-28T17:00:18+00:00",
    "envio_pendente": null
+  },
+  "mod_qMu1u8xbrJM": {
+   "id": "mod_qMu1u8xbrJM",
+   "canal": "br",
+   "status": "postado",
+   "criado_em": "2026-11-28T17:01:49+00:00",
+   "atualizado_em": "2026-11-28T17:01:54+00:00",
+   "tipo": "short",
+   "jogo": "Grand Theft Auto VI",
+   "titulo": "Neon perde a paciência com o Jason por causa de um momento no GTA 6 😭",
+   "gancho": "NEON VS JASON NO GTA 6",
+   "descricao": "Neon perde a paciência com o Jason por causa de um momento no GTA 6 😭\n\nIdeia e gameplay: ImGoochy (https://www.youtube.com/watch?v=qMu1u8xbrJM)\nVersão em português: Corte City.\n\n#gta6 #gtavi #shorts",
+   "tags": [
+    "gta 6",
+    "gta vi",
+    "gta 6 gameplay",
+    "shorts",
+    "cortes gta"
+   ],
+   "feito_em": "2026-11-28T17:01:49+00:00",
+   "nome": "ImGoochy",
+   "streamer": "corte-city",
+   "plataforma": "youtube",
+   "quadro": "modelado",
+   "duracao": 16.7,
+   "modelo_de": "https://www.youtube.com/watch?v=qMu1u8xbrJM",
+   "video_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/mod_qMu1u8xbrJM.mp4",
+   "video_asset": 805307273,
+   "thumb_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/mod_qMu1u8xbrJM.jpg",
+   "thumb_asset": 805307394,
+   "youtube_id": "B6cuAqZS-4k",
+   "publicar_em": "2026-11-30T15:00:00Z",
+   "postado_em": "2026-11-28T17:01:54+00:00",
+   "envio_pendente": null
   }
  },
  "clipes_vistos": [
@@ -36717,7 +36751,7 @@
   "2026-11-25": 100,
   "2026-11-26": 100,
   "2026-11-27": 400,
-  "2026-11-28": 200
+  "2026-11-28": 300
  },
  "envios": {
   "2026-11-18": 40,
@@ -36729,7 +36763,7 @@
   "2026-11-24": 6,
   "2026-11-25": 1,
   "2026-11-26": 1,
-  "2026-11-28": 2
+  "2026-11-28": 3
  },
  "canais_yt": {
   "@IShowSpeed": "UCWsDFcIhY2DBi3GB5uykGXA"
