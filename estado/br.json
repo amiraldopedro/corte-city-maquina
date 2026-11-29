@@ -10481,7 +10481,7 @@
    "id": "yt_LCNP8-RqI0g_0",
    "plataforma": "youtube",
    "streamer": "ReactsLOUDCoringaOficial",
-   "nome": "Reacts LOUD Coringa ",
+   "nome": "Reacts LOUD Coringa",
    "canal": "br",
    "video_id": null,
    "inicio": 0.0,
@@ -10497,11 +10497,52 @@
    "views": 1067,
    "n_clipes": 1,
    "score": 10000,
-   "status": "novo",
-   "prioridade": true,
+   "status": "postado",
+   "prioridade": false,
    "criado_em": "2026-11-19T03:07:43+00:00",
-   "atualizado_em": "2026-11-19T19:22:52+00:00",
-   "isolar_voz": false
+   "atualizado_em": "2026-11-29T22:47:26+00:00",
+   "isolar_voz": false,
+   "youtube_id": "xVTpxFeVPE8",
+   "publicar_em": "2026-12-01T15:00:00Z",
+   "postado_em": "2026-11-29T22:47:26+00:00",
+   "envio_pendente": null,
+   "tipo": "short",
+   "titulo": "Reacts LOUD Coringa: Coringa vai transformar a casa toda em cenário de GTA 6",
+   "gancho": "CASA GTA",
+   "descricao": "Reacts LOUD Coringa: Coringa vai transformar a casa toda em cenário de GTA 6\nCoringa conta como vão ser as lives de lançamento do GTA 6: a galera da NGCast vai à casa dele e o estúdio e a churrasqueira viram cenário do jogo. Cortes e reação do Coringa sobre a semana do GTA 6, com tudo tematizado.\n\n🎮 Live original: https://www.youtube.com/@ReactsLOUDCoringaOficial\n\nCanal de fãs, sem vínculo oficial com a Rockstar Games nem com os streamers. Todos os direitos pertencem aos seus criadores. Se algo for seu e você quiser a remoção, avise nos comentários.\n\n#gta6 #gtavi #shorts",
+   "tags": [
+    "coringa gta 6",
+    "reacts loud coringa",
+    "live lançamento gta 6",
+    "casa tematizada gta 6",
+    "ngcast gta 6",
+    "loud coringa",
+    "lives de gta 6",
+    "cortes gta 6",
+    "gta 6 momentos engraçados",
+    "gta 6",
+    "reacts loud coringa gta 6",
+    "gta rp",
+    "cortes",
+    "cortes gta",
+    "shorts"
+   ],
+   "feito_em": "2026-11-29T22:47:23+00:00",
+   "corte": [
+    12.5,
+    49.0
+   ],
+   "layout": "webcam",
+   "cerebro": "ia",
+   "nota": 4,
+   "quadro": null,
+   "duracao": 36.5,
+   "video_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_0.mp4",
+   "video_asset": 810178939,
+   "thumb_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_0.jpg",
+   "thumb_asset": 810179005,
+   "kit_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_0_kit.pdf",
+   "kit_zip_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_0_kit.zip"
   },
   "yt_LCNP8-RqI0g_1": {
    "id": "yt_LCNP8-RqI0g_1",
@@ -37085,7 +37126,7 @@
   "2026-11-26": 100,
   "2026-11-27": 400,
   "2026-11-28": 300,
-  "2026-11-29": 200
+  "2026-11-29": 300
  },
  "envios": {
   "2026-11-19": 24,
@@ -37097,7 +37138,7 @@
   "2026-11-25": 1,
   "2026-11-26": 1,
   "2026-11-28": 3,
-  "2026-11-29": 2
+  "2026-11-29": 3
  },
  "canais_yt": {
   "@IShowSpeed": "UCWsDFcIhY2DBi3GB5uykGXA"
