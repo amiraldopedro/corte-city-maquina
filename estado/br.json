@@ -10620,7 +10620,7 @@
    "id": "yt_LCNP8-RqI0g_2",
    "plataforma": "youtube",
    "streamer": "ReactsLOUDCoringaOficial",
-   "nome": "Reacts LOUD Coringa ",
+   "nome": "Reacts LOUD Coringa",
    "canal": "br",
    "video_id": null,
    "inicio": 0.0,
@@ -10636,11 +10636,52 @@
    "views": 1004,
    "n_clipes": 1,
    "score": 9998,
-   "status": "novo",
-   "prioridade": true,
+   "status": "postado",
+   "prioridade": false,
    "criado_em": "2026-11-19T03:07:43+00:00",
-   "atualizado_em": "2026-11-19T19:22:52+00:00",
-   "isolar_voz": false
+   "atualizado_em": "2026-12-01T02:20:27+00:00",
+   "isolar_voz": false,
+   "youtube_id": "rznnppirNHM",
+   "publicar_em": "2026-12-02T00:00:00Z",
+   "postado_em": "2026-12-01T02:20:27+00:00",
+   "envio_pendente": null,
+   "tipo": "short",
+   "titulo": "Reacts LOUD Coringa: Coringa já pagou passagem e vai levar equipe pro GTA 6",
+   "gancho": "VIAGEM",
+   "descricao": "Reacts LOUD Coringa: Coringa já pagou passagem e vai levar equipe pro GTA 6\nCoringa conta que vai levar cerca de 3 pessoas de equipe para a viagem do lançamento do GTA 6 e que já pagou a passagem de uma delas. Nestes cortes da live ele explica o plano de gravar tudo em alta qualidade, uma reação cheia de bastidores.\n\n🎮 Live original: https://www.youtube.com/@ReactsLOUDCoringaOficial\n\nCanal de fãs, sem vínculo oficial com a Rockstar Games nem com os streamers. Todos os direitos pertencem aos seus criadores. Se algo for seu e você quiser a remoção, avise nos comentários.\n\n#gta6 #gtavi #shorts",
+   "tags": [
+    "coringa gta 6",
+    "reacts loud coringa",
+    "live de lançamento gta 6",
+    "viagem lançamento gta 6",
+    "equipe coringa gta 6",
+    "lives gta 6",
+    "cortes gta 6",
+    "gta 6 momentos engraçados",
+    "gta 6 reação",
+    "gta 6",
+    "reacts loud coringa gta 6",
+    "gta rp",
+    "cortes",
+    "cortes gta",
+    "shorts"
+   ],
+   "feito_em": "2026-12-01T02:20:24+00:00",
+   "corte": [
+    23.26,
+    52.3
+   ],
+   "layout": "webcam",
+   "cerebro": "ia",
+   "nota": 4,
+   "quadro": null,
+   "duracao": 29.0,
+   "video_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_2.mp4",
+   "video_asset": 815398204,
+   "thumb_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_2.jpg",
+   "thumb_asset": 815398279,
+   "kit_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_2_kit.pdf",
+   "kit_zip_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/yt_LCNP8-RqI0g_2_kit.zip"
   },
   "yt_LCNP8-RqI0g_longo": {
    "id": "yt_LCNP8-RqI0g_longo",
@@ -32782,7 +32823,6 @@
    "clipe_url": "https://www.twitch.tv/alanzoka/clip/TangibleDistinctDadCmonBruh-SUrdV4BWzu5DnfNn",
    "clipe_ids": [
     "ShortAbrasiveKleeBabyRage-q3qRYm0Ay5vPp18k",
-    "ShortAbrasiveKleeBabyRage-q3qRYm0Ay5vPp18k",
     "TangibleDistinctDadCmonBruh-SUrdV4BWzu5DnfNn",
     "HandsomeSpinelessPuffinBrokeBack-Bj6R4IvN2sadCflD",
     "TacitCredulousThymeOSkomodo-4BVyo9MCdYSBC3Zf",
@@ -32791,7 +32831,6 @@
    "titulos_chat": [
     "Cuidado pra n cair",
     "Karma negativo",
-    "Cuidado pra não cair",
     "Cuidado pra não cair",
     "cuidado pra nao cair",
     "alanzoka: reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim"
@@ -32985,8 +33024,7 @@
     "ELE MATERIALIZOU",
     "veio a música dele!!!!!",
     "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim",
-    "Materializou a música",
-    "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim"
+    "Materializou a música"
    ],
    "views": 702,
    "n_clipes": 6,
@@ -33038,13 +33076,11 @@
    "clipe_url": "https://www.twitch.tv/alanzoka/clip/VivaciousHonestOwlPeteZarollTie-fGzV-Q98dqCC-ZOd",
    "clipe_ids": [
     "SneakyRudeAntOMGScoots-GrXq7hMRtZrqsEpu",
-    "SneakyRudeAntOMGScoots-GrXq7hMRtZrqsEpu",
     "RamshackleCooperativePepperoniMVGame-SHxa7b8wW9lI9UHt",
     "VivaciousHonestOwlPeteZarollTie-fGzV-Q98dqCC-ZOd"
    ],
    "titulos_chat": [
     "FREE WILLY",
-    "Abri a live e do nada uma baleia .",
     "Abri a live e do nada uma baleia .",
     "nham nham"
    ],
@@ -33111,10 +33147,8 @@
    "titulos_chat": [
     "ESSA LETRA N DÁKKKKK",
     "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim - !progresso",
-    "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim - !progresso",
     "alall",
-    "pouuura",
-    "reta final do gta 6 aproveitem enquanto pode porque em breve tudo chegará ao fim - !progresso"
+    "pouuura"
    ],
    "views": 33,
    "n_clipes": 6,
@@ -37804,7 +37838,7 @@
   "2026-11-27": 400,
   "2026-11-28": 300,
   "2026-11-29": 300,
-  "2026-11-30": 100
+  "2026-11-30": 200
  },
  "envios": {
   "2026-11-20": 5,
@@ -37816,7 +37850,7 @@
   "2026-11-26": 1,
   "2026-11-28": 3,
   "2026-11-29": 1,
-  "2026-11-30": 1
+  "2026-11-30": 2
  },
  "canais_yt": {
   "@IShowSpeed": "UCWsDFcIhY2DBi3GB5uykGXA"
