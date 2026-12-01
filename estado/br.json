@@ -33200,8 +33200,51 @@
    "quadro": "gta6",
    "_priorizado": true,
    "score_v": 2,
-   "status": "novo",
-   "criado_em": "2026-12-01T02:15:21+00:00"
+   "status": "postado",
+   "criado_em": "2026-12-01T02:15:21+00:00",
+   "youtube_id": "ol_y_mk8Vqc",
+   "publicar_em": "2026-12-02T15:00:00Z",
+   "postado_em": "2026-12-01T02:24:19+00:00",
+   "envio_pendente": null,
+   "tipo": "short",
+   "titulo": "Alanzoka achou a praia dos pelados no GTA 6: 'meu Deus",
+   "gancho": "MEU DEUS",
+   "descricao": "Alanzoka achou a praia dos pelados no GTA 6: 'meu Deus\nAlanzoka corre com a Lucia pela praia do GTA 6 e dá de cara com um monte de gente pelada tomando sol, e a reação dele é de choque. Depois ele leva a personagem para meditar nas pedras, num dos cortes mais engraçados da live, com reação ao vivo.\n\n🎮 Live original: https://twitch.tv/alanzoka\n\nCanal de fãs, sem vínculo oficial com a Rockstar Games nem com os streamers. Todos os direitos pertencem aos seus criadores. Se algo for seu e você quiser a remoção, avise nos comentários.\n\n#gta6 #gtavi #shorts",
+   "tags": [
+    "alanzoka gta 6",
+    "praia dos pelados gta 6",
+    "praia de nudismo gta 6",
+    "lucia gta 6",
+    "alanzoka reação gta 6",
+    "meditação gta 6",
+    "gta 6 momentos engraçados",
+    "cortes alanzoka",
+    "cortes gta 6",
+    "gta 6",
+    "alanzoka",
+    "gta rp",
+    "cortes",
+    "cortes gta",
+    "shorts"
+   ],
+   "feito_em": "2026-12-01T02:24:12+00:00",
+   "corte": [
+    32.2,
+    61.0
+   ],
+   "layout": "webcam",
+   "cerebro": "ia",
+   "nome": "Alanzoka",
+   "nota": 6,
+   "duracao": 28.8,
+   "prioridade": false,
+   "video_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/2945432770_23893.mp4",
+   "video_asset": 815409802,
+   "thumb_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/2945432770_23893.jpg",
+   "thumb_asset": 815409975,
+   "kit_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/2945432770_23893_kit.pdf",
+   "kit_zip_url": "https://github.com/amiraldopedro/corte-city-arquivos/releases/download/prontos/2945432770_23893_kit.zip",
+   "atualizado_em": "2026-12-01T02:24:19+00:00"
   },
   "2945392870_1711": {
    "id": "2945392870_1711",
@@ -37838,7 +37881,7 @@
   "2026-11-27": 400,
   "2026-11-28": 300,
   "2026-11-29": 300,
-  "2026-11-30": 200
+  "2026-11-30": 300
  },
  "envios": {
   "2026-11-20": 5,
@@ -37850,7 +37893,7 @@
   "2026-11-26": 1,
   "2026-11-28": 3,
   "2026-11-29": 1,
-  "2026-11-30": 2
+  "2026-11-30": 3
  },
  "canais_yt": {
   "@IShowSpeed": "UCWsDFcIhY2DBi3GB5uykGXA"
