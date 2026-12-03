@@ -1545,6 +1545,8 @@ def acao_painel(cfg: Config, a):
                 f"cat={v['snippet'].get('categoryId')} tags={len(v['snippet'].get('tags', []))} | {v['snippet']['title'][:50]}")
     elif acao == "apagar_video":  # apaga do YouTube os vídeos pelo ID do momento (vários separados por vírgula)
         apagar_videos(cfg, cfg.canal(a.canal), [x.strip() for x in a.id.split(",") if x.strip()])
+    elif acao == "apagar_canal":  # canal encerrado: apaga do YouTube todos os vídeos que a máquina subiu
+        apagar_canal(cfg, cfg.canal(a.canal))
     elif acao == "desagendar":  # tira da programação (fica privado, nada é apagado) o que não é clipe da Twitch nem post do X
         desagendar_reaproveitados(cfg, cfg.canal(a.canal))
     elif acao == "reagendar":  # espalha os Shorts agendados na grade nova e conserta títulos com nome de canal
@@ -1633,6 +1635,33 @@ def apagar_videos(cfg: Config, canal: Canal, ids: list[str]):
             est.atualizar(mid, status="removido", motivo="apagado a pedido (restrição de idade)")
             log(f"  apagado {m['youtube_id']} ({(m.get('titulo') or '')[:60]})")
     est.salvar()
+
+
+def apagar_canal(cfg: Config, canal: Canal):
+    from googleapiclient.errors import HttpError
+    from maquina.youtube import YouTube
+    est = Estado(canal.id)
+    yt = YouTube(cfg.yt_client_id, cfg.yt_client_secret, canal.refresh_token).yt
+    alvos = [m for m in est.momentos.values() if m.get("youtube_id") and m["status"] in ("postado", "pausado")]
+    feitos = 0
+    for m in alvos:
+        try:
+            yt.videos().delete(id=m["youtube_id"]).execute()
+        except HttpError as e:
+            txt = str(e)
+            if "quota" in txt.lower():
+                log("  acabou a cota do YouTube de hoje: o resto fica pra amanhã")
+                break
+            if e.resp.status != 404:
+                log(f"  {m['youtube_id']}: não deu ({txt[:120]})")
+                continue
+        est.atualizar(m["id"], status="removido", motivo="canal encerrado (02/12)")
+        feitos += 1
+        if feitos % 20 == 0:
+            est.salvar()
+    est.salvar()
+    resto = sum(1 for m in est.momentos.values() if m.get("youtube_id") and m["status"] in ("postado", "pausado"))
+    log(f"  APAGADOS {feitos} vídeos; faltam {resto}")
 
 
 def reaproveitado(m: dict) -> bool:
